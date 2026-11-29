@@ -1,3 +1,8 @@
+# scSimEval 0.99.19
+
+* **Simplified Package Description**: Streamlined the `Description` field in `DESCRIPTION` to concisely summarize `SingleCellExperiment`-based benchmarking across `scRNA-seq`, `scATAC-seq`, paired multiomics, and unpaired multiomics datasets, aligned with the package documentation site.
+
+
 # scSimEval 0.99.18
 
 * **Metric Value Ranges in Master Reference Table**: Added a dedicated `Range` column documenting the theoretical bounds for all 56 canonical evaluation measures in the `metrics-catalog` vignette (`vignettes/metrics-catalog.Rmd`) and rebuilt the `pkgdown` documentation site.
